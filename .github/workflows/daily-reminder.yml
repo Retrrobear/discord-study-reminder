@@ -1,18 +1,40 @@
-name: Daily Discord Study Reminder
+
+name: Daily Discord Study Tracker
 
 on:
   schedule:
     - cron: "30 12 * * *"
   workflow_dispatch:
 
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-study-tracker
+  cancel-in-progress: false
+
 jobs:
-  send-reminder:
+  study-reminder:
     runs-on: ubuntu-latest
+    timeout-minutes: 130
+
     steps:
-      - name: Check out repository
+      - name: Checkout repository
         uses: actions/checkout@v4
-      - name: Send Discord reminder
-        run: python send_reminder.py
+        with:
+          persist-credentials: true
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Discord library
+        run: pip install discord.py
+
+      - name: Run study tracker
+        run: python bot.py
         env:
-          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
+          CHANNEL_ID: ${{ secrets.CHANNEL_ID }}
           DISCORD_USER_ID: ${{ secrets.DISCORD_USER_ID }}
