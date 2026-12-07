@@ -1,17 +1,14 @@
+
 import os
 import json
 import urllib.request
+import urllib.error
 
 webhook_url = os.environ["DISCORD_WEBHOOK_URL"]
 user_id = os.environ["DISCORD_USER_ID"]
 
-message = (
-    f"<@{user_id}> It’s 6 PM — time for your study session!\n"
-    "Work through today’s Excel/SQL tasks and complete 30 minutes of German A1."
-)
-
 payload = json.dumps({
-    "content": message,
+    "content": f"<@{user_id}> It's study time! Complete today's Excel/SQL tasks and 30 minutes of German A1.",
     "allowed_mentions": {"users": [user_id]}
 }).encode("utf-8")
 
@@ -22,5 +19,10 @@ request = urllib.request.Request(
     method="POST"
 )
 
-with urllib.request.urlopen(request, timeout=20) as response:
-    print(f"Discord responded: {response.status}")
+try:
+    with urllib.request.urlopen(request, timeout=20) as response:
+        print("Reminder sent successfully!")
+except urllib.error.HTTPError as error:
+    print("Discord error:", error.code)
+    print("Details:", error.read().decode("utf-8"))
+    raise
