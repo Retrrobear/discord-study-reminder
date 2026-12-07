@@ -1,0 +1,17 @@
+{
+  "backlog": [
+    "Main study (45 min): Excel fundamentals — Learn Excel interface, rows, columns and cells.",
+    "Practical work (45 min): Complete an exercise or add something to your portfolio related to Excel fundamentals.",
+    "German (30 min): Complete a A1 lesson and revise vocabulary."
+  ],
+  "history": [
+    {
+      "date": "2026-12-07",
+      "completed": 0,
+      "doing": 0,
+      "postponed": 3,
+      "carried_forward": 3
+    }
+  ],
+  "last_run": "2026-12-07"
+}
