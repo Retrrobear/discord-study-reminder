@@ -15,7 +15,10 @@ payload = json.dumps({
 request = urllib.request.Request(
     webhook_url,
     data=payload,
-    headers={"Content-Type": "application/json"},
+    headers={
+    "Content-Type": "application/json",
+    "User-Agent": "DiscordBot (https://github.com, 1.0)"
+},
     method="POST"
 )
 
