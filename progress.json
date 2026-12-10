@@ -1,11 +1,14 @@
 {
   "backlog": [
+    "Practical work (45 min): Complete an exercise or add something to your portfolio related to Excel fundamentals.",
+    "Main study (45 min): Excel fundamentals — Practise IF, SUMIF and COUNTIF.",
+    "Practical work (45 min): Complete an exercise or add something to your portfolio related to Excel fundamentals.",
+    "German (30 min): Complete a A1 lesson and revise vocabulary.",
     "German (30 min): Complete a A1 lesson and revise vocabulary.",
     "Main study (45 min): Excel fundamentals — Learn Excel interface, rows, columns and cells.",
     "Practical work (45 min): Complete an exercise or add something to your portfolio related to Excel fundamentals.",
     "German (30 min): Complete a A1 lesson and revise vocabulary.",
-    "Main study (45 min): Excel fundamentals — Learn SUM, AVERAGE and COUNT.",
-    "Practical work (45 min): Complete an exercise or add something to your portfolio related to Excel fundamentals."
+    "Main study (45 min): Excel fundamentals — Learn SUM, AVERAGE and COUNT."
   ],
   "history": [
     {
@@ -21,7 +24,14 @@
       "doing": 0,
       "postponed": 0,
       "carried_forward": 6
+    },
+    {
+      "date": "2026-12-10",
+      "completed": 0,
+      "doing": 0,
+      "postponed": 0,
+      "carried_forward": 9
     }
   ],
-  "last_run": "2026-12-09"
+  "last_run": "2026-12-10"
 }
