@@ -1,11 +1,6 @@
 {
   "backlog": [
     "German (30 min): Complete a A1 lesson and revise vocabulary.",
-    "Main study (45 min): Excel fundamentals — Create a retail sales spreadsheet.",
-    "Practical work (45 min): Complete an exercise or add something to your portfolio related to Excel fundamentals.",
-    "Main study (45 min): Excel fundamentals — Create a retail sales spreadsheet.",
-    "Practical work (45 min): Complete an exercise or add something to your portfolio related to Excel fundamentals.",
-    "German (30 min): Complete a A1 lesson and revise vocabulary.",
     "German (30 min): Complete a A1 lesson and revise vocabulary.",
     "Main study (45 min): Excel fundamentals — Practise data entry and formatting.",
     "Practical work (45 min): Complete an exercise or add something to your portfolio related to Excel fundamentals.",
@@ -50,7 +45,15 @@
     "Practical work (45 min): Complete an exercise or add something to your portfolio related to Excel fundamentals.",
     "German (30 min): Complete a A1 lesson and revise vocabulary.",
     "German (30 min): Complete a A1 lesson and revise vocabulary.",
-    "German (30 min): Complete a A1 lesson and revise vocabulary."
+    "German (30 min): Complete a A1 lesson and revise vocabulary.",
+    "Main study (45 min): Excel fundamentals — Create a retail sales spreadsheet.",
+    "Practical work (45 min): Complete an exercise or add something to your portfolio related to Excel fundamentals.",
+    "German (30 min): Complete a A1 lesson and revise vocabulary.",
+    "German (30 min): Complete a A1 lesson and revise vocabulary.",
+    "Main study (45 min): Excel fundamentals — Create a retail sales spreadsheet.",
+    "Practical work (45 min): Complete an exercise or add something to your portfolio related to Excel fundamentals.",
+    "Main study (45 min): Excel fundamentals — Create a retail sales spreadsheet.",
+    "Practical work (45 min): Complete an exercise or add something to your portfolio related to Excel fundamentals."
   ],
   "history": [
     {
@@ -171,7 +174,14 @@
       "doing": 0,
       "postponed": 0,
       "carried_forward": 51
+    },
+    {
+      "date": "2026-12-26",
+      "completed": 0,
+      "doing": 0,
+      "postponed": 0,
+      "carried_forward": 54
     }
   ],
-  "last_run": "2026-12-25"
+  "last_run": "2026-12-26"
 }
